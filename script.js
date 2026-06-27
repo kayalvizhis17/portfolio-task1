@@ -1,0 +1,7 @@
+// Portfolio Website JavaScript
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    console.log("Portfolio Website Loaded Successfully");
+
+});
